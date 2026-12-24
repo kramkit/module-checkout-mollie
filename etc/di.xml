@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <type name="KramKit\Checkout\Model\HostedMethods">
+        <arguments>
+            <argument name="guidancePaths" xsi:type="array">
+                <item name="mollie" xsi:type="string">kramkit_checkout/payment_guidance/mollie</item>
+            </argument>
+            <argument name="continuations" xsi:type="array">
+                <item name="mollie" xsi:type="object">KramKit\CheckoutMollie\Model\MollieContinuation\Proxy</item>
+            </argument>
+        </arguments>
+    </type>
+    <type name="KramKit\CheckoutMollie\Model\MollieContinuation">
+        <arguments>
+            <argument name="tokens" xsi:type="object">Mollie\Payment\Api\Webapi\PaymentTokenRequestInterface\Proxy</argument>
+        </arguments>
+    </type>
+</config>
