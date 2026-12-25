@@ -2,6 +2,14 @@
 
 This optional Magento 2 module adds Mollie-hosted payments to KramKit Checkout.
 
+## Install with Composer
+
+This release candidate is for staging and provider sandbox testing. From your staging Magento project root, install the exact candidate with Composer.
+
+```sh
+composer require 'kramkit/module-checkout-mollie:0.1.0-rc.1'
+```
+
 ## Supported methods
 
 | Payment method | Magento code |
